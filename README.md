@@ -19,7 +19,7 @@
  
 ## 🎯 Open To
  
-Fresher roles in **Data Entry**, **MIS Executive**, **Back Office** and **Junior Data Analyst**.
+Fresher roles in **Data Analyst**.
  
 ---
  
